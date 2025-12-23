@@ -1,0 +1,64 @@
+[
+  {
+    "id": "moonblast",
+    "displayName": "月光冲击",
+    "description": "闪耀着银色光芒的神秘饮品。这杯鸡尾酒充满魔力，散发出淡淡的光辉。",
+    "recipe": {
+      "ingredients": {
+        "Adelhyde": 2,
+        "PowderedDelta": 1,
+        "Karmotrine": 3
+      },
+      "techniques": [
+        "Shake"
+      ]
+    },
+    "isDefault": false,
+    "imageUrl": "assets/drinks/moonblast.png"
+  },
+  {
+    "id": "sunrise_special",
+    "displayName": "日出特调",
+    "description": "如日出般绚烂的渐变色彩。温暖的色调代表着新的开始。",
+    "recipe": {
+      "ingredients": {
+        "Adelhyde": 1,
+        "BronsonExtract": 2,
+        "Flanergide": 1
+      },
+      "techniques": [
+        "AddIce",
+        "Shake"
+      ]
+    },
+    "isDefault": false,
+    "imageUrl": "assets/drinks/sunrise_special.png"
+  },
+  {
+    "id": "deep_sea",
+    "displayName": "深海遗迹",
+    "description": "深蓝色的秘密，蕴含着海洋的力量。",
+    "recipe": {
+      "ingredients": {
+        "BronsonExtract": 3,
+        "PowderedDelta": 2
+      },
+      "techniques": [
+        "Aging"
+      ]
+    },
+    "isDefault": false,
+    "imageUrl": "assets/drinks/deep_sea.png"
+  },
+  {
+    "id": "unknown_mixture",
+    "displayName": "未知混合物",
+    "description": "这杯饮品的效果未知...小心为上。可能有奇异的副作用。",
+    "recipe": {
+      "ingredients": {},
+      "techniques": []
+    },
+    "isDefault": true,
+    "imageUrl": "assets/drinks/unknown.png"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "add_ice",
+    "type": "AddIce",
+    "displayName": "加冰",
+    "position": {
+      "x": 300,
+      "y": 450
+    },
+    "canSelectMultiple": false
+  },
+  {
+    "id": "aging",
+    "type": "Aging",
+    "displayName": "陈化",
+    "position": {
+      "x": 400,
+      "y": 450
+    },
+    "canSelectMultiple": false
+  },
+  {
+    "id": "shake",
+    "type": "Shake",
+    "displayName": "摇晃",
+    "position": {
+      "x": 500,
+      "y": 450
+    },
+    "canSelectMultiple": false
+  }
+]
